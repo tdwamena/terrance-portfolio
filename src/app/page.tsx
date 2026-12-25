@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import About from "@/components/About";
+import Education from "@/components/Education";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 
@@ -31,9 +32,29 @@ export default function Home() {
           technical projects, leading teams, and driving measurable business
           results.
         </p>
+
+        <div className="mt-8 flex flex-wrap justify-center gap-4">
+          <a
+            href="/Terrance-Dwamena-Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-lg bg-orange-500 px-5 py-3 font-semibold text-black hover:bg-orange-400"
+          >
+            View Resume
+          </a>
+
+          <a
+            href="/Terrance-Dwamena-Resume.pdf"
+            download
+            className="rounded-lg border border-orange-500 px-5 py-3 font-semibold text-orange-500 hover:bg-gray-900"
+          >
+            Download Resume
+          </a>
+        </div>
       </section>
 
       <About />
+      <Education />
       <Experience />
       <Projects />
     </main>
