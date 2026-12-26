@@ -21,7 +21,7 @@ export default function Education() {
               M.S. Cybersecurity &amp; Information Assurance
             </h3>
             <p className="mt-2 text-gray-400">
-              University of Michigan–Dearborn
+              University of Michigan
             </p>
           </article>
 
